@@ -1,0 +1,14 @@
+---
+galaxy_info:
+  author: seu_nome
+  namespace: devops
+  role_name: servidor_nginx
+  description: Role Ansible para instalar e configurar o servidor web Nginx com testes Molecule e Testinfra
+  license: MIT
+  min_ansible_version: "2.1"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - jammy
+
+dependencies: []
